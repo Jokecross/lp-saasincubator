@@ -17,12 +17,10 @@ var SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
 var SOURCE = 'saas-incubator';
 
 /* Pixel Meta : vide = rien n'est chargé.
-   PageView à l'arrivée, Lead à l'envoi du formulaire.
-   [À FOURNIR : ID du pixel Meta] */
+   PageView à l'arrivée, Lead à l'envoi du formulaire. */
 var PIXEL_META = '';
 
-/* Lien WhatsApp de la page merci. Vide = « WhatsApp bientôt disponible ».
-   [À FOURNIR] */
+/* Lien WhatsApp de la page merci. Vide = le bouton reste caché. */
 var WHATSAPP = '';
 
 /* Appelée après l'enregistrement du lead, avec le lead complet.

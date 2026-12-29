@@ -2,3 +2,4 @@ captures/
 .DS_Store
 .vercel
 .env*
+README.md
