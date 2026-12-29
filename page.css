@@ -1,0 +1,39 @@
+/* Notre formulaire (un seul écran), dans le style de la page. */
+#application.court .intro{margin:0 0 6px;color:var(--gray);font-size:clamp(15px,1.8vw,17px)}
+#application.court .champ{margin-top:18px;border:0;padding:0;min-width:0}
+#application.court .nom{display:block;padding:0;font-size:15px;font-weight:600;letter-spacing:-.01em;color:var(--ink);background:none;border:0}
+#application.court .entry{margin-top:8px;font-size:17px;padding:14px 16px}
+#application.court .duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#application.court .tel{display:flex;gap:10px;margin-top:8px}
+#application.court .tel .entry{margin-top:0;min-width:0}
+#application.court .tel select.entry{flex:0 0 auto;width:auto;max-width:132px;padding-inline:12px;appearance:auto;cursor:pointer}
+#application.court .tel input.entry{flex:1}
+#application.court .hint{margin-top:6px;font-size:14px}
+#application.court .options{margin-top:10px;grid-template-columns:1fr 1fr;gap:10px}
+#application.court .options label{font-size:17px;padding:13px 16px;cursor:pointer}
+#application.court .accord{display:flex;align-items:flex-start;gap:10px;margin-top:18px;font-size:14.5px;line-height:1.4;color:var(--gray);cursor:pointer}
+#application.court .accord input{margin-top:2px;width:17px;height:17px;flex:0 0 auto;accent-color:var(--accent)}
+#application .leurre{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+@media (max-width:520px){#application.court .champ{margin-top:14px}#application.court .entry{padding:12px 13px;font-size:16px}#application.court .options label{padding:12px 12px;font-size:16px;gap:9px}.fenetre{padding:10px 8px}.fenetre-carte{padding:18px 8px 8px;border-radius:20px}.fenetre-carte form#application{padding:16px 14px}}
+
+/* Le formulaire en fenêtre, par-dessus la page. */
+.fenetre{position:fixed;inset:0;z-index:1000;display:none;overflow-y:auto;overscroll-behavior:contain;padding:clamp(12px,4vh,48px) 12px;background:rgba(29,32,34,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);text-align:center}
+.fenetre.ouverte{display:block;animation:fenetre-fond .18s ease-out}
+.fenetre-carte{--form-width:640px;position:relative;width:min(640px,100%);margin:0 auto;padding:clamp(22px,4vw,34px) clamp(14px,3vw,28px) clamp(16px,3vw,26px);background:var(--paper);border-radius:22px;box-shadow:0 30px 80px -20px rgba(25,32,52,.5);animation:fenetre-carte .22s ease-out}
+.fenetre-carte h2{margin:0 34px;font-size:clamp(24px,4.6vw,34px);line-height:1.1;letter-spacing:-.04em}
+.fenetre-carte .enrollment{margin-block:16px}
+.fenetre-carte #application{text-align:left}
+.fenetre .fermer{position:absolute;top:12px;right:12px;width:36px;height:36px;border:0;border-radius:50%;background:#fff;color:var(--ink);font-size:15px;cursor:pointer;box-shadow:0 1px 2px #1920340a,0 6px 16px -8px #19203433}
+.fenetre .fermer:hover{background:var(--ink);color:#fff}
+#reperes{margin:44px 0 110px}
+#reperes .application-info{max-width:820px;margin-top:0}
+@keyframes fenetre-fond{from{opacity:0}to{opacity:1}}
+@keyframes fenetre-carte{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (max-width:640px){#reperes{margin:32px 0 80px}}
+@media (prefers-reduced-motion:reduce){.fenetre.ouverte,.fenetre-carte{animation:none}}
+.fenetre-carte form#application{padding:clamp(18px,3.2vw,30px);box-shadow:0 0 0 6px #fa651e1a}
+#postuler.fenetre{margin:0}
+.fenetre-carte h2{margin-bottom:18px}
+
+/* Le bouton du haut, placé sous la vidéo. */
+.hero .pitch + script + a.cta{margin-top:clamp(20px,2.8svh,34px)}

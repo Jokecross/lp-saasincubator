@@ -1,0 +1,5 @@
+# Fichiers de travail : jamais servis par le site.
+captures/
+README.md
+.gitignore
+supabase/
