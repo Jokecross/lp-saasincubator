@@ -37,3 +37,7 @@
 
 /* Le bouton du haut, placé sous la vidéo. */
 .hero .pitch + script + a.cta{margin-top:clamp(20px,2.8svh,34px)}
+
+/* La vidéo du haut : image fixe + bouton « Lancer la vidéo » au centre. */
+.pitch .unmute:not([hidden]){padding-left:0;background:linear-gradient(#05070c33,#05070c33);cursor:pointer}
+.pitch .unmute .speaker svg{width:38%;margin-left:6%}
